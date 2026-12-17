@@ -60,7 +60,7 @@ For a matrix containing the first 25 numbers, the generated spiral looks like th
 ```bash
 python main.py
 ```
-
+You can also use the executable located in /dist/Block-path-finder.exe
 4. Enter a positive integer when prompted.
 
 The program generates the corresponding spiral matrix and displays the route associated with the entered number.

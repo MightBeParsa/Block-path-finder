@@ -1,4 +1,4 @@
-# Center-Out Spiral Number Generator
+# Center-Out Spiral Number Generator and Path finder
 
 A Python project that generates a two-dimensional matrix filled with consecutive numbers in a spiral pattern, starting from the center and expanding outward.
 
